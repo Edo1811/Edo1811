@@ -4,10 +4,11 @@
 
 <img src="banner.svg" alt="Hey, I'm Edo - Founder & Lead Developer @ Rana Studios" width="600" />
 
-Stuttgart-based, self-taught, and I build things so that i can show them at a job application \#no-to-oracle. Specialized in C++, Js and Java (Minecarft Paper or Fabric)
+Stuttgart-based, self-taught, and I do things with computers. Specialized in C++, Js and Java (Minecarft mods)
 
-*Coding since 9. Started with Minecraft command blocks*
+*Coding since 9, Started with command blocks*
 
+click these :D
 [<img src="ranastudios-logo.png" height="28" alt="Rana Studios" />](https://ranastudios.dev) [![ranastudios.dev](https://img.shields.io/badge/ranastudios.dev-0d1117?style=for-the-badge)](https://ranastudios.dev)
 
 [![Discord](https://img.shields.io/badge/Discord-0d1117?style=for-the-badge&logo=discord&logoColor=A78BFA)](https://discord.gg/VB44MyD7YD)
@@ -18,19 +19,19 @@ Stuttgart-based, self-taught, and I build things so that i can show them at a jo
 
 ---
 
-## 👤 About me
+## About me
 
-- 🎮 Minecraft Crystal PvP main, sometimes gta and call of duty
-- 🍳 Cooking is a serious hobby
-- 🚲 Bike rides, rarely
-- 🗣️ Italian, german, english, and pretending to know french
+- Minecraft Crystal PvP main, sometimes gta and rainbow 6 siege
+- Cooking is a serious hobby
+- Bike rides, sometimes
+- Italian, german, english, and pretending to know french
 
 ---
 
-## 🏢 Founder & Lead Developer @ Rana Studios
+## Founder & Lead Developer @ Rana Studios
 
 I run **Rana Studios**, where I lead development on everything.
-Backend is my home, JavaScript especially, and Claude wi- ehm i mean **I** will happily go as low-level as C++ when a project needs it.
+We do games, websites and customs, just send me a [mail](mailto:edo.buccilli@ranastudios.dev)
 
 ## Did you always want to make a website but didnt know how and didnt know who to call? We can help you. Send us a ping!
 [Contact us!](mailto:contact@ranastudios.dev)
@@ -38,7 +39,7 @@ Backend is my home, JavaScript especially, and Claude wi- ehm i mean **I** will 
 
 ---
 
-## 🧾 Receipts
+## Receipts
 
 | Project | What it is |
 |---|---|
@@ -51,6 +52,7 @@ Backend is my home, JavaScript especially, and Claude wi- ehm i mean **I** will 
 | **Varispeed** | Where people get their "slowed" edits from - [click me!](https://varispeed.ranastudios.dev) |
 | **Structura** | Build logic out of blocks. Recursion you can zoom into forever, it yells at you when your structure can't escape itself and every step goes *click*. Open source! [click me!](https://github.com/Edo1811/Structura) |
 | **MMaRP** | Moderation Manager and Ranks Plugin. Revolutionizing minecraft moderation (still in dev) [click me!](https://mmarp.ranastudios.dev)
+|---|---|
 ---
 
 <div align="center">
