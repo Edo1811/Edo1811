@@ -9,6 +9,7 @@ Stuttgart-based, self-taught, and I do things with computers. Specialized in C++
 *Coding since 9, Started with command blocks*
 
 click these :D
+
 [<img src="ranastudios-logo.png" height="28" alt="Rana Studios" />](https://ranastudios.dev) [![ranastudios.dev](https://img.shields.io/badge/ranastudios.dev-0d1117?style=for-the-badge)](https://ranastudios.dev)
 
 [![Discord](https://img.shields.io/badge/Discord-0d1117?style=for-the-badge&logo=discord&logoColor=A78BFA)](https://discord.gg/VB44MyD7YD)
